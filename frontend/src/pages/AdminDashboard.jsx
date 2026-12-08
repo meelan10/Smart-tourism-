@@ -468,7 +468,7 @@ export default function AdminDashboard({ navigate, user }) {
                               <span style={{ fontWeight:700, color:"var(--text)", fontSize:"0.88rem" }}>
                                 {r.destination?.name || r.hotel?.name || r.guide?.name || r.content_type}
                               </span>
-                              <span style={{ color:"var(--clay-gold)" }}>{"★".repeat(r.rating)}</span>
+                              <span style={{ color:"var(--clay-gold)" }}>{"★*".repeat(r.rating)}</span>
                             </div>
                             <p style={{ margin:"4px 0 0", fontSize:"0.82rem", color:"var(--text3)", fontWeight:500 }}>{r.comment}</p>
                           </div>
@@ -484,4 +484,4 @@ export default function AdminDashboard({ navigate, user }) {
       </div>
     </div>
   );
-}
+};
