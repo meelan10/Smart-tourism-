@@ -67,7 +67,7 @@ export function SearchPage({ navigate, pageParams }) {
                 flexShrink: 0,
               }}
             ></i>
-
+;
             <input
               type="text"
               value={query}
